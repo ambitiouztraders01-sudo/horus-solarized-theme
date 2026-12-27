@@ -3,7 +3,7 @@
 A local OpenCode theme: the built-in default token tree with Solarized-derived
 dark-mode hues. Light mode is unchanged from the OpenCode default.
 
-Status: local draft. Not yet published to a public repository.
+Published at https://github.com/ambitiouztraders01-sudo/horus-solarized-theme
 
 Basis: derivative work — token tree from OpenCode's built-in default theme,
 dark palette derived from the Solarized color palette. Check the upstream

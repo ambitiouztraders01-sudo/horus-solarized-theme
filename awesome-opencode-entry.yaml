@@ -1,9 +1,9 @@
-# DRAFT entry for awesome-opencode data/themes/
-# TODO before submitting: replace repo with the real published repo URL.
-# awesome-opencode requires: public repo, maintained (commit within 90 days),
-# at least 25 stars, repo at least 30 days old, OpenCode setup documented.
+# Draft entry for awesome-opencode data/themes/horus-solarized.yaml
+# Repo published 2026-12-27. Before opening the awesome-opencode PR, the
+# repo must be at least 30 days old with at least 25 stars, and maintained
+# (commit within 90 days), per awesome-opencode/contributing.md.
 name: Horus Solarized
-repo: https://github.com/REPLACE-WITH-OWNER/horus-solarized-theme
+repo: https://github.com/ambitiouztraders01-sudo/horus-solarized-theme
 tagline: Solarized-derived dark hues for OpenCode on the default token tree
 description: A dark-mode OpenCode V2 theme retaining the default token tree and light mode, with dark hue scales derived from the Solarized palette (Solarized base colors for neutrals, Solarized accents for red/orange/yellow/green/cyan/blue/purple).
 scope:
